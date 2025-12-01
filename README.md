@@ -17,7 +17,7 @@ A sophisticated, responsive landing page for a luxury fashion boutique.
 - Google Fonts
 
 ## Live Demo
-[View Live Site](https://YOUR-USERNAME.github.io/boutique-landing-page/)
+https://boutique-landing-page.vercel.app/
 
 ## Fiverr Services
 This page was created by a Fiverr freelancer. Need a similar website? [Hire me on Fiverr](https://www.fiverr.com/s/akXq05G)
